@@ -11,4 +11,12 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+  # アプリを開いた瞬間に「今日の予定（home）」を表示する設定
+  root 'schedules#home'
+
+  # 一覧(index)・詳細(show)・作成(new/create)・編集(edit/update)・削除(destroy)
+
+  resources :schedules
+
 end
